@@ -1,4 +1,3 @@
-name: Build AutoEnder
 
 on:
   push:
