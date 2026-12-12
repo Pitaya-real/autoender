@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "id": "autoender",
+  "version": "${version}",
+  "name": "AutoEnder",
+  "description": "Client mod: tự farm Enderman, lấy Ender Pearl từ rương, dò giá /ah và tự đăng bán.",
+  "authors": ["you"],
+  "license": "MIT",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autoender.AutoEnderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
