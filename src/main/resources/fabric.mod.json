@@ -17,7 +17,7 @@
     "sources": "https://github.com/Pitaya-real/autoender",
     "issues": "https://github.com/Pitaya-real/autoender/issues"
   },
-  "license": "All-Rights-Reserved",
+  "license": "MIT",
   "icon": "assets/autoender/icon.png",
   "environment": "client",
   "entrypoints": {
