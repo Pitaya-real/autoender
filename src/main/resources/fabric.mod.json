@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "id": "autoender",
+  "version": "${version}",
+  "name": "AutoEnder",
+  "description": "Mod client: tự farm Enderman, lấy Ender Pearl từ rương, dò giá /ah và tự đăng bán, kèm bảng theo dõi tiền bán.",
+  "authors": [
+    {
+      "name": "Pitaya-real",
+      "contact": {
+        "homepage": "https://github.com/Pitaya-real"
+      }
+    }
+  ],
+  "contact": {
+    "homepage": "https://github.com/Pitaya-real/autoender",
+    "sources": "https://github.com/Pitaya-real/autoender",
+    "issues": "https://github.com/Pitaya-real/autoender/issues"
+  },
+  "license": "All-Rights-Reserved",
+  "icon": "assets/autoender/icon.png",
+  "environment": "client",
+  "entrypoints": {
+    "client": ["com.autoender.AutoEnderClient"]
+  },
+  "depends": {
+    "fabricloader": ">=0.18.0",
+    "minecraft": "~1.21.11",
+    "java": ">=21",
+    "fabric-api": "*"
+  }
+}
