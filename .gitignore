@@ -1,0 +1,18 @@
+# Gradle / build
+.gradle/
+build/
+out/
+run/
+bin/
+
+# IDE
+.idea/
+*.iml
+.vscode/
+.classpath
+.project
+.settings/
+
+# Hệ điều hành
+.DS_Store
+Thumbs.db
